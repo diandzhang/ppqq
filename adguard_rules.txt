@@ -63,6 +63,7 @@
 ||08ax793ene.ollsk.xyz:51600^
 ||08flei9.s8760921.com:8891^
 ||08vgpcfbys.iqfmc.xyz:51600^
+||0b8pkvg.mn84k15r.vip:8283^
 ||0dxrdr7.ba2fqcm5m7hn.vip:51500^
 ||0g3il.cc^
 ||0gdjxm.36x6s2.cc:51500^
@@ -1022,6 +1023,7 @@
 ||fu.rgohjxs.com^
 ||fxdxdfd.078239.lifestyle:8283^
 ||fxgdgx.035683.lifestyle:8283^
+||fxig1sv.jx84r15k.vip:8283^
 ||fyaaje2.7kbqxhev3bn0.co:51500^
 ||fzjepol.wq8d5dfu5fj9.vip:51500^
 ||g0hf4q.cc^
